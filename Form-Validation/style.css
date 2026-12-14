@@ -1,0 +1,79 @@
+:root {
+  --background: #666;
+  --text: #fff;
+  --input-bg: #f3f6f7;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100vh;
+  min-width: 320px;
+  background-color: var(--background);
+  color: var(--text);
+}
+
+main {
+  height: inherit;
+  width: inherit;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form {
+  display: flex;
+  width: clamp(400px, 70vw, 650px);
+  flex-direction: column;
+  padding: 20px 50px;
+  gap: 18px;
+  box-shadow: 0 0 5px rgba(25, 25, 25, 0.5);
+  border-radius: 10px;
+  border: none;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+input:user-valid {
+  border: 1px solid greenyellow;
+}
+
+input:user-invalid {
+  border: 1px solid red;
+}
+
+input:user-invalid, input:user-valid {
+  border-radius: 10px;
+}
+
+label::after {
+  content: " *";
+  color: red;
+}
+
+.error-message {
+  color: red;
+  margin-left: 10px;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.confirm {
+  padding: 10px 30px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  background-color: rgb(31, 185, 31);
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}

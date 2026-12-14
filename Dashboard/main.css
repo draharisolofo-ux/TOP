@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
 
 :root {
   --base-blue: rgb(70, 149, 252);
@@ -8,7 +8,7 @@
 
 * {
   margin: 0;
-  font-family: 'Roboto', sans-serif;
+  font-family: "Roboto", sans-serif;
   padding: 0;
   box-sizing: border-box;
 }
@@ -26,7 +26,8 @@ header {
   padding: 20px;
 }
 
-header, header > * {
+header,
+header > * {
   display: flex;
   flex-direction: column;
   gap: 40px;
@@ -97,7 +98,8 @@ a {
   border-radius: 50%;
 }
 
-.profile-actions, .profile-actions div:first-child {
+.profile-actions,
+.profile-actions div:first-child {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -112,7 +114,8 @@ a {
   font-size: 20px;
 }
 
-.greet, .name-display {
+.greet,
+.name-display {
   font-weight: 600;
   margin: 5px 0;
 }
@@ -148,7 +151,7 @@ a {
   gap: 20px;
 }
 
-.main p{
+.main p {
   color: grey;
   font-size: 14px;
 }
@@ -184,7 +187,8 @@ a {
   margin-bottom: 10px;
 }
 
-.announcement, .trending {
+.announcement,
+.trending {
   background-color: var(--base-text-light);
   padding: 30px;
   border-radius: 5px;
@@ -194,5 +198,5 @@ a {
 }
 
 #trending-title {
-   margin-top: 10px;
+  margin-top: 10px;
 }

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Validation</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <form novalidate>
+        <div>
+          <label for="email">Email</label>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            required
+            placeholder="random@xmail.com"
+            autocomplete="off"
+          />
+          <span class="error-message"></span>
+        </div>
+        <div>
+          <label for="country">Country</label>
+          <input
+            type="text"
+            name="country"
+            id="country"
+            required
+            placeholder="USA"
+            autocomplete="off"
+          />
+          <span class="error-message"></span>
+        </div>
+        <div>
+          <label for="postalCode">Postal Code</label>
+          <input
+            type="text"
+            name="postalCode"
+            id="postalCode"
+            minlength="3"
+            required
+            placeholder="Ex: 110"
+            autocomplete="off"
+          />
+          <span class="error-message"></span>
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input
+            type="password"
+            name="password"
+            id="password"
+            placeholder=""
+            autocomplete="off"
+            required
+          />
+          <span class="error-message"></span>
+        </div>
+        <div>
+          <label for="confirmPassword">Confirm Password</label>
+          <input
+            type="password"
+            name="confirmPassword"
+            id="confirmPassword"
+            placeholder=""
+            autocomplete="off"
+            required
+          />
+          <span class="error-message"></span>
+        </div>
+        <div>
+          <button class="confirm">Confirm</button>
+        </div>
+      </form>
+    </main>
+  </body>
+</html>

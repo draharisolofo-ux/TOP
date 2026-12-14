@@ -1,13 +1,13 @@
 :root {
   --player-one-color: rgb(9, 182, 198);
-  --player-two-color : rgb(203, 5, 5);
+  --player-two-color: rgb(203, 5, 5);
 }
 
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
 main {
@@ -72,7 +72,8 @@ button {
   background-color: rgb(253, 133, 42);
 }
 
-.replay, .reset {
+.replay,
+.reset {
   display: none;
 }
 

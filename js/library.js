@@ -8,8 +8,7 @@ const tbody = document.querySelector("tbody");
 let myLibrary = [];
 
 class Book {
-  constructor(title, author, pages, read) 
-  {
+  constructor(title, author, pages, read) {
     this.id = crypto.randomUUID();
     this.title = title;
     this.author = author;
@@ -17,32 +16,30 @@ class Book {
     this.read = read;
   }
 
-  toggleRead()
-  {
+  toggleRead() {
     this.read = !this.read;
   }
 }
 
-const create = function(title, author, pages, read = false) {
+const create = function (title, author, pages, read = false) {
   const book = new Book(title, author, pages, read);
   myLibrary.push(book);
   showBooks();
-}
+};
 
 function check(id) {
-  const book = myLibrary.find(b => b.id === id);
+  const book = myLibrary.find((b) => b.id === id);
   book.toggleRead();
   showBooks();
 }
 
 function removeBook(id) {
-  myLibrary = myLibrary.filter(b => b.id != id);
+  myLibrary = myLibrary.filter((b) => b.id != id);
 }
 
-function showBooks()
-{
+function showBooks() {
   tbody.innerHTML = "";
-  for(let book of myLibrary) {
+  for (let book of myLibrary) {
     addRow(book);
   }
 }
@@ -63,13 +60,13 @@ function addRow(book) {
   removeBtn.type = "button";
   removeBtn.textContent = "Remove";
   removeBtn.classList.add("btn-remove");
-  removeBtn.addEventListener('click', () => {
+  removeBtn.addEventListener("click", () => {
     tr.remove();
     removeBook(tr.cells[0].textContent);
   });
-  checkBtn.addEventListener('click', function() {
+  checkBtn.addEventListener("click", function () {
     check(tr.cells[0].textContent);
-  })
+  });
   actionRow.append(checkBtn, removeBtn);
   idRow.textContent = book.id;
   titleRow.textContent = book.title;
@@ -80,8 +77,8 @@ function addRow(book) {
   tbody.append(tr);
 }
 
-btn.addEventListener('click', (e) => {
+btn.addEventListener("click", (e) => {
   e.preventDefault();
   create(title.value, author.value, pages.valueAsNumber, read.value);
   title.value = author.value = pages.value = read.value = "";
-})
+});
