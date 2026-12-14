@@ -1,0 +1,44 @@
+:root {
+  --add: rgb(99, 180, 97);
+  --bg: #f1f1f1;
+  --text: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: var(--bg);
+}
+
+#container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+img {
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgb(0 0 0 / .5);
+  background-color: var(--add);
+  color: var(--text);
+  position: relative;
+}
+
+button:active {
+  bottom: -2px;
+  box-shadow: none;
+}
